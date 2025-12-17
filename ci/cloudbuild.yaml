@@ -1,0 +1,11 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-t", "${_REGION}-docker.pkg.dev/${_PROJECT}/${_REPO}/komotion-admin:${SHORT_SHA}", "app/admin"]
+  - name: gcr.io/cloud-builders/docker
+    args: ["push", "${_REGION}-docker.pkg.dev/${_PROJECT}/${_REPO}/komotion-admin:${SHORT_SHA}"]
+substitutions:
+  _PROJECT: cep-komotion
+  _REPO: komotion-images
+  _REGION: asia-south1
+images:
+  - "${_REGION}-docker.pkg.dev/${_PROJECT}/${_REPO}/komotion-admin:${SHORT_SHA}"
