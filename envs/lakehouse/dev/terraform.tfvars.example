@@ -1,0 +1,4 @@
+# Example terraform.tfvars for lakehouse/dev — copy to `terraform.tfvars` and fill values
+lakehouse_project_id = "your-lakehouse-project-id"
+dataset_id = "komotion_analytics"
+location = "US"

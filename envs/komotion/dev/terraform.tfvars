@@ -1,0 +1,10 @@
+komotion_project_id = "cep-komotion"
+region = "asia-south1"
+artifact_repo_id = "komotion-images"
+cloud_run_service_name = "komotion-admin"
+runtime_sa_email = "sa-komotion-runtime@cep-komotion.iam.gserviceaccount.com"
+migration_sa_email = null
+cdn_origin_name = "gcs-origin-videos"
+videos_bucket_url = "gs://komotion-videos"
+cdn_service_name = "media-cdn-service"
+cdn_hostname = "cdn.example.com"

@@ -1,0 +1,11 @@
+# Example terraform.tfvars for komotion/dev — copy to `terraform.tfvars` and fill values
+komotion_project_id = "your-komotion-project-id"
+region = "asia-south1"
+artifact_repo_id = "komotion-images"
+cloud_run_service_name = "komotion-admin"
+runtime_sa_email = "service-account@your-komotion-project-id.iam.gserviceaccount.com"
+migration_sa_email = null
+cdn_origin_name = "komotion-origin"
+videos_bucket_url = "gs://your-videos-bucket"
+cdn_service_name = "komotion-cdn"
+cdn_hostname = "cdn.example.com"
